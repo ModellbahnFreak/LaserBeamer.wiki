@@ -1,0 +1,2 @@
+The inspiration for the project were multiple great light shows which the creators of the program watched. These light shows used lasers to acheive great looking effects in combination with some fog. Due to budget and safety limitations on their own light shows they searched for a sollution to have those cool effects without having to use a show laser.
+Other people had done similar things before (see README) but those programs didn't have the functionality which was wanted. So an own app was created.
