@@ -2,7 +2,8 @@ To use this application, you have to follow those steps:
 
 **Please Note: The most recent Version of the `LaserBeamer`-Application doesn't require the `LaserClient` any more!<br>**
 
-1. Download the jar-file of the [Server (LaserBeamer)](https://github.com/ModellbahnFreak/LaserBeamer/raw/master/build/LaserBeamer.jar), the software which shows the effects. Save it on the PC which is connected to the video projector (beamer).
+1. Download the zip-file of the Software. You can find it on the [releases page](https://github.com/ModellbahnFreak/LaserBeamer/releases). It's recomended to use the most recent version. _(Note: Not all releases may include binary files. Then you'll have to choos a older version wth binaries)_
+2. Save it on the PC which is connected to the video projector (beamer).
 3. Download and install _Java_ version 8 (1.8) or 9.
 4. To launch the applications you have two options:
      1. Locate the JAR-file in your file browser and double click it.
